@@ -1,0 +1,13 @@
+* { margin: 0px;
+    padding: 0px;
+}
+
+.jumbotron {
+    padding-top: 6rem;
+    background-color: #e2edff;
+}
+#projects { background-color: #e2edff;}
+h2 { text-align: center;}
+section { padding-top: 5rem;}
+.card-text { font-family: fantasy;}
+p { font-family: Sans-Serif;}
